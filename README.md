@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+I'm Pawan  
+IT student | Java & Python  
+Learning DSA, SQL and ML basics
 <!--
 **pawan-444/pawan-444** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
